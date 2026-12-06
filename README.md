@@ -48,6 +48,7 @@ This list focuses on the *harness*, not the model. Every component here exists b
   - [👁️ Observability & Tracing](#observability--tracing)
   - [🐛 Debugging & Developer Experience](#debugging--developer-experience)
   - [🧑‍💼 Human-in-the-Loop](#human-in-the-loop)
+  - [🔄 Contract Drift & Entropy Management](#contract-drift--entropy-management)
 - [🔍 Reference Implementations](#reference-implementations)
   - [🎓 Tutorials & Educational](#tutorials--educational)
   - [🏭 Generators & Meta-Harnesses](#generators--meta-harnesses)
@@ -489,6 +490,12 @@ Testing and security skills for Claude Code, with previews: [agentcraft.dev](htt
 - [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE for coding agents. Agent notifications on desktop and phone plus voice replies let a human answer a waiting agent away from the machine, while the session keeps running in tmux over SSH. ![Stars](https://img.shields.io/github/stars/gal064/muxflow?style=flat-square&label=%E2%98%85&color=yellow)
 - [Alice&Bot](https://github.com/uriva/alice-and-bot) — Open-source (MIT), end-to-end encrypted messaging network built for cross-harness multi-agent and human-in-the-loop group chats. Any agent on any runtime gets a free RSA-2048 keypair identity, Ed25519-signed webhooks, or a zero-dependency stdio MCP server (`npx -y alice-and-bot-mcp`) to pair with a human's desktop/mobile PWA (with voice messages, live voice calls, encrypted push notifications, and inline progress spinners) or embeddable web chat widgets. ![Stars](https://img.shields.io/github/stars/uriva/alice-and-bot?style=flat-square&label=%E2%98%85&color=yellow)
 - [Human-in-the-Loop Approval — LLM UX Patterns](https://stepikin.com/llm-ux-patterns/human-in-the-loop/) — UX-side reference for the approval gate most entries here implement in code: what the approval card must show (action, target, reversibility, cost), which responses to offer (approve, edit-then-approve, deny), and when not to ask. Includes a live interactive demo and engineering notes; part of a free 32-pattern library that also covers agent permissions, plan preview and undo.
+
+### Contract Drift & Entropy Management
+
+Tools that detect and repair stale references when agent contracts, schemas, or prompts change — preventing silent runtime failures and documentation drift.
+
+- [Agent Contract Drift Sweeper](https://github.com/Rob-Claw/agent-contract-drift-sweeper) — Log a schema or prompt change, scan for stale references across prompts, API routes, docs, and UI, and drive a triage-ready cleanup checklist before production drifts. ![Stars](https://img.shields.io/github/stars/Rob-Claw/agent-contract-drift-sweeper?style=flat-square&label=★&color=yellow)
 
 ---
 
