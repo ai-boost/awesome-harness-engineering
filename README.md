@@ -715,6 +715,8 @@ Real repositories worth studying — each with a note on *why* it's worth your t
 
 ---
 
+- [AgentLint](https://github.com/0xmariowu/AgentLint) — Deterministic 58-check linter and empirical benchmark (4,533 open-source repos) for agent harness files (`CLAUDE.md`, `AGENTS.md`, `.cursor/rules`, hooks, and CI workflows), with a free browser auditor and zero-auth remote MCP at [agentlint.app](https://www.agentlint.app/). ![Stars](https://img.shields.io/github/stars/0xmariowu/AgentLint?style=flat-square&label=★&color=yellow)
+
 ## Templates
 
 Reusable starting points for harness artifacts. Copy and adapt.
