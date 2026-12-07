@@ -684,6 +684,8 @@ Real repositories worth studying — each with a note on *why* it's worth your t
 
 ---
 
+- [pg-readonly-guard-mcp](https://github.com/khanglvm/pg-readonly-guard-mcp) — Zero-dependency 5-layer read-only PostgreSQL MCP guardrail (lexer-level SQL gate, `READ ONLY` transaction wrapper, timeouts, row cap, and dedicated role SQL) backed by a 32-vector bypass benchmark blocking 32/32 adversarial mutations at 1.6 us/query with 0/18 false positives. Useful as a deterministic database permission boundary for coding and analytics agents instead of fragile `SELECT`-prefix regex checks. ![Stars](https://img.shields.io/github/stars/khanglvm/pg-readonly-guard-mcp?style=flat-square&label=★&color=yellow)
+
 ## Evals & Verification
 
 - [Nautilus Compass](https://github.com/chunxiaoxx/nautilus-compass) — Independent verification & judging service for AI-agent claims: preregistered gates, third-party recomputation with per-case evidence, and a public errata/ledger of its own published mistakes. Runs LongMemEval-based memory evals and the PRECOR study on quantization-induced judge degradation. ![Stars](https://img.shields.io/github/stars/chunxiaoxx/nautilus-compass?style=flat-square&label=★&color=yellow)
