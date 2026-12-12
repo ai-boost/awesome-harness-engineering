@@ -287,6 +287,8 @@ Agent workflow skills for Claude Code, by category with previews: [agentcraft.de
 - [Argo](https://github.com/taxueseek/argo) — Multi-engine metasearch, web/PDF fetching, and evidence verification MCP server and CLI across 300+ sources and 18 languages, with zero-key fallback to free/local engines. Built for agent harnesses to curb context bloat and hallucination: compact `--yaml` / `--agent` outputs cut web payload tokens by ~40–47% with lossless citations, while `--verify` and `argo research` fetch full primary sources and attach credibility scores instead of relying on search snippets. ![Stars](https://img.shields.io/github/stars/taxueseek/argo?style=flat-square&label=★&color=yellow)
 - [Agent Reliability Skills](https://github.com/trustabl/agent-reliability-skills) — MCP server that reads a repo's dependency manifests, detects the agent SDKs in use, and generates a repo-specific `SKILL.md` of reliability rules for those SDKs, so the coding agent builds new agents against the same checks the analyzer enforces. ![Stars](https://img.shields.io/github/stars/trustabl/agent-reliability-skills?style=flat-square&label=★&color=yellow)
 
+- [PACT](https://github.com/Balanov/pact) — Repo-local contract format for agent-initiated payments: a quote, consent, commit and receipt chained by digests, with a reference CLI, conformance vectors and an independent Go verifier so a harness can check a payment trail offline.
+
 ### Permissions & Authorization
 
 - [Beyond Permission Prompts](https://www.anthropic.com/engineering/claude-code-sandboxing) — Structured authorization patterns for agents: how to give agents the right permissions without relying on prompt-level trust.
