@@ -117,6 +117,8 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [What breaks when you run twenty agents at once](https://jedarden.com/notes/what-breaks-at-twenty-agents/) - Failure taxonomy from a year of unattended coding-agent fleets: eight ways a fleet dies, none of them the model, and the operational discipline they add up to.
 - [Decomposition is concurrency control](https://jedarden.com/guides/workflow/#s06-decomposition-is-concurrency-control) - Cutting work into tasks is also choosing the concurrency: a design-time file partition ("Owns" lines) serialises overlapping tasks through dependency edges instead of runtime negotiation.
 
+- [oncall-skills](https://github.com/aniketatgithub/oncall-skills) - Production-engineering skills for coding agents where operational judgment (change safety, rollback calls, alert triage) is backed by deterministic executable checks and published evals, plus an ONCALL.md spec for repo-local on-call context.
+
 ## Specs, Agent Files & Workflow Design
 
 ### Instruction Files & Formats
