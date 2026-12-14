@@ -792,6 +792,8 @@ DevOps skills for Claude Code, with previews: [agentcraft.dev](https://agentcraf
 
 ---
 
+- [oncall-skills](https://github.com/aniketatgithub/oncall-skills) — Production-engineering skills for coding agents (change-safety, alert triage, rollback calls, postmortems) where each skill pairs judgment guidance with a deterministic executable check and published evals, plus an ONCALL.md spec for repo-local on-call context. Worth including as a worked example of verification-first harness design for operations work.
+
 ## Related Awesome Lists
 
 Lists that cover adjacent territory — overlapping but not identical scope.
