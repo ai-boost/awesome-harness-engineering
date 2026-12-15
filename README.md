@@ -742,6 +742,7 @@ Real repositories worth studying — each with a note on *why* it's worth your t
 - [How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches](https://arxiv.org/abs/2611.34875) — November 2026 measurement of patch minimality: on SWE-bench Verified 11% of an agent patch's code units are unneeded (89% of those alter behavior), with the surplus dominated by tests and docs there but by real code on DeepSWE, varying strongly by model and — on DeepSWE — negatively correlated with resolve rate. The harness payoff is the intervention comparison: a test-guided pruning pass after the agent finishes removes most unneeded code (67% recall, 46% precision) while 89% of pruned patches still resolve, beating self-auditing on recall (self-auditing wins precision at 36%/66%) — turning "did the agent touch more than the task needed" from a review vibe into a measurable diff-hygiene gate the harness can enforce, and arguing benchmarks should report code necessity next to resolve rate.
 
 ---
+- [Why I Stopped Trusting Clean Benchmarks and LLM-as-Judge Alone](https://calderbuild.github.io/blog/2026/12/06/why-clean-benchmarks-and-llm-judges-fail/) — Empirical field notes on replacing a 66% LLM table-lookup error rate with 100% lookup accuracy via deterministic code, item-level Cohen's kappa (-0.004) judge collapse, and an 82.5% to 43.8% production OCR drop.
 
 ## Templates
 
@@ -806,6 +807,7 @@ Lists that cover adjacent territory — overlapping but not identical scope.
 - [DEEP-JLU/Awesome-Graph-Engineering](https://github.com/DEEP-JLU/Awesome-Graph-Engineering) — August 2026 survey companion on graph engineering in the era of LLM agents, organizing research from model intelligence through individual intelligence (loop architecture, runtime orchestration, memory, environment feedback) to system intelligence (task graphs, agent coordination, state management). Its loop-architecture and state-management sections are a research-grade complement to this list, and the graph/ontology framing — treating harness state as explicit, evolvable structure rather than implicit prompt residue — is a genuinely different lens on the same problems. ![Stars](https://img.shields.io/github/stars/DEEP-JLU/Awesome-Graph-Engineering?style=flat-square&label=★&color=yellow)
 
 ---
+- [awesome-deepseek-harness](https://github.com/calderbuild/awesome-deepseek-harness) — Curated DeepSeek Harness (`dsh`) resources covering plugin architecture, Cordis primitives, packages, and write-ups.
 
 ## Contributing
 
