@@ -311,6 +311,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [AgentPlane](https://github.com/basilisk-labs/agentplane) - Git-native workflow-control harness that stores task records, policy, verification evidence, and closure state as reviewable repository artifacts.
 - [SAKO](https://github.com/Thakay/sako) - Repo-local task ledger and finish gate for Claude Code and Codex sessions: tasks, ownership and check evidence live in plain Markdown files, and SessionStart and Stop hooks check each session in and flag unrecorded work, stale or missing check results, and uncommitted changes before it ends.
 - [harness-scope](https://github.com/shimo4228/harness-scope) - MIT Claude Code mod that scopes a global harness per repo: named profiles in `~/.claude` decide which skills, agents, instruction files and tools each repo loads, with no network requests or model calls.
+- [CrewBee](https://github.com/CrewBeeLab/CrewBee) - MIT-licensed Agent Team asset layer for OpenCode (`1.x` and `2.x`) that packages prompts, role profiles, complexity routing, independent Reviewer gates, and completion criteria into flat 4-file Team directories with per-artifact partial overrides.
 
 ## Contributing
 
