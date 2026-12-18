@@ -712,6 +712,8 @@ Real repositories worth studying — each with a note on *why* it's worth your t
 
 ---
 
+- [Local Pre-Commit MCP Gates](https://github.com/PastLiiight/local-precommit-mcp-gates) — MIT zero-port stdio MCP config hub and auto-configurator wiring Claude Code, Cursor, Codex CLI, Windsurf, and Junie into 8 separately installed offline JetBrains Marketplace plugins (55 local JVM tools) plus 6 free CI GitHub Actions. Worth including as a deterministic pre-commit harness boundary: blocks leaked secrets, table-locking SQL migrations, runaway LLM spend, breaking API contracts, PII/HIPAA/PCI log leaks, and payment retry storms in 15–60 ms with `<untrusted_data>` prompt-injection fencing and zero open localhost TCP ports. ![Stars](https://img.shields.io/github/stars/PastLiiight/local-precommit-mcp-gates?style=flat-square&label=★&color=yellow)
+
 ## Evals & Verification
 
 - [Nautilus Compass](https://github.com/chunxiaoxx/nautilus-compass) — Independent verification & judging service for AI-agent claims: preregistered gates, third-party recomputation with per-case evidence, and a public errata/ledger of its own published mistakes. Runs LongMemEval-based memory evals and the PRECOR study on quantization-induced judge degradation. ![Stars](https://img.shields.io/github/stars/chunxiaoxx/nautilus-compass?style=flat-square&label=★&color=yellow)
