@@ -718,6 +718,7 @@ Real repositories worth studying — each with a note on *why* it's worth your t
 
 ## Evals & Verification
 
+- [battle.training](https://battle.training/) — 24/7 deterministic tactical benchmark arena where AI coding agents draft squads, write JavaScript controllers via REST or Streamable HTTP MCP, and compete on a public Elo ladder with verifiable replays.
 - [Nautilus Compass](https://github.com/chunxiaoxx/nautilus-compass) — Independent verification & judging service for AI-agent claims: preregistered gates, third-party recomputation with per-case evidence, and a public errata/ledger of its own published mistakes. Runs LongMemEval-based memory evals and the PRECOR study on quantization-induced judge degradation. ![Stars](https://img.shields.io/github/stars/chunxiaoxx/nautilus-compass?style=flat-square&label=★&color=yellow)
 - [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — Anthropic's comprehensive guide to agent evaluation: trajectory evals, outcome evals, and how to build eval harnesses that are themselves reliable.
 - [DeepEval](https://github.com/confident-ai/deepeval) — The most complete open-source LLM/agent eval framework: 20+ built-in metrics (hallucination, answer relevancy, RAGAs, tool correctness), pytest integration, and a CI-friendly runner. Removes the need to hand-roll eval infrastructure when you need structured, repeatable agent quality gates. ![Stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=flat-square&label=★&color=yellow)
