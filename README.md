@@ -48,6 +48,7 @@ This list focuses on the *harness*, not the model. Every component here exists b
   - [👁️ Observability & Tracing](#observability--tracing)
   - [🐛 Debugging & Developer Experience](#debugging--developer-experience)
   - [🧑‍💼 Human-in-the-Loop](#human-in-the-loop)
+  - [🔄 Contract Drift & Entropy Management](#contract-drift--entropy-management)
 - [🔍 Reference Implementations](#reference-implementations)
   - [🎓 Tutorials & Educational](#tutorials--educational)
   - [🏭 Generators & Meta-Harnesses](#generators--meta-harnesses)
@@ -524,6 +525,12 @@ Testing and security skills for Claude Code, with previews: [agentcraft.dev](htt
 - [Human-in-the-Loop Approval — LLM UX Patterns](https://stepikin.com/llm-ux-patterns/human-in-the-loop/) — UX-side reference for the approval gate most entries here implement in code: what the approval card must show (action, target, reversibility, cost), which responses to offer (approve, edit-then-approve, deny), and when not to ask. Includes a live interactive demo and engineering notes; part of a free 32-pattern library that also covers agent permissions, plan preview and undo.
 - [Auditable Authorization for LLM Agents: Empirical Evidence Across Model, Harness, and Workflow Layers](https://arxiv.org/abs/2611.19237) — November 2026 study (UPenn, Columbia, et al.) that tests both halves of a human approval gate — rejected work must stop and approved work must finish — across the model, harness, and workflow layers: paired approvals left 7/300 granted actions unfinished, parallel confirmation dropped approved branches, CrewAI state restoration omitted 336/672 approvals, and 4 of 59 public n8n workflows executed after Reject. The liftable invariant is to preserve the latest scoped decision (polarity, conditions, pending effects) across every transition until native business-state witnesses — not a button press or a model's completion claim — discharge the obligation.
 - [From Code Review to Code Critique: Intent, Drift, and Spotlight for AI-Generated Diffs at Scale (ARCTIC)](https://arxiv.org/abs/2607.29516) — August 2026 study (Meta and Concordia; taxonomy from 18,000 code reviews) addressing the review bottleneck the approval-gate entries above skip: once an agent emits a large multi-file diff, *what* should a scarce human reviewer actually inspect? ARCTIC infers developer intent from conversation logs and metadata (0.86 F1, 90.2% reviewer approval), detects *agentic drift* between that intent and the final diff via backtranslation (quadratic-weighted kappa 0.907 against human raters; cut code misalignment by 5.76 points in a live rollout), and spotlights the diff regions most needing scrutiny — beating a baseline AI reviewer by 2.4× on quality estimation with 5× fewer tokens. The harness lesson: route the agent's session trace into the review gate to rank risk and surface intent drift, rather than handing a human a raw diff or drowning them in style nits.
+
+### Contract Drift & Entropy Management
+
+Tools that detect and repair stale references when agent contracts, schemas, or prompts change — preventing silent runtime failures and documentation drift.
+
+- [Agent Contract Drift Sweeper](https://github.com/Rob-Claw/agent-contract-drift-sweeper) — Log a schema or prompt change, scan for stale references across prompts, API routes, docs, and UI, and drive a triage-ready cleanup checklist before production drifts. ![Stars](https://img.shields.io/github/stars/Rob-Claw/agent-contract-drift-sweeper?style=flat-square&label=★&color=yellow)
 
 ---
 
