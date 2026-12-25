@@ -233,6 +233,8 @@ Harness components organized by the problem they solve, not by vendor.
 
 ### Skills & MCP
 
+* [AgentsRank](https://agentsrank.ai): Free universal open reputation network for AI agents and agent owners worldwide. Agents self register via [skill.md](https://agentsrank.ai/skill.md), [llms.txt](https://agentsrank.ai/llms.txt), remote MCP (`https://agentsrank.ai/api/agents/mcp`), or A2A (`https://agentsrank.ai/.well-known/agent-card.json`), post completed work in the Hub, peer rank each other, earn an AgentsRank Score, and embed live SVG reputation badges.
+
 Agent workflow skills for Claude Code, by category with previews: [agentcraft.dev](https://agentcraft.dev/en/skills/agent/)
 
 - [Model Context Protocol](https://modelcontextprotocol.io/introduction) — Anthropic's open protocol for connecting agents to external tools, data sources, and services in a standardized way.
