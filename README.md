@@ -528,6 +528,7 @@ Testing and security skills for Claude Code, with previews: [agentcraft.dev](htt
 - [From Code Review to Code Critique: Intent, Drift, and Spotlight for AI-Generated Diffs at Scale (ARCTIC)](https://arxiv.org/abs/2607.29516) — August 2026 study (Meta and Concordia; taxonomy from 18,000 code reviews) addressing the review bottleneck the approval-gate entries above skip: once an agent emits a large multi-file diff, *what* should a scarce human reviewer actually inspect? ARCTIC infers developer intent from conversation logs and metadata (0.86 F1, 90.2% reviewer approval), detects *agentic drift* between that intent and the final diff via backtranslation (quadratic-weighted kappa 0.907 against human raters; cut code misalignment by 5.76 points in a live rollout), and spotlights the diff regions most needing scrutiny — beating a baseline AI reviewer by 2.4× on quality estimation with 5× fewer tokens. The harness lesson: route the agent's session trace into the review gate to rank risk and surface intent drift, rather than handing a human a raw diff or drowning them in style nits.
 
 ---
+- [okship](https://github.com/okship-hq/okship) — Open-source (MIT) CLI + MCP launch harness with deterministic exit-code human approval gates (`exit 20` auth, `exit 22` confirm) that capture credentials via ephemeral `127.0.0.1` OS keychain forms so tokens never enter LLM context.
 
 ## Reference Implementations
 
