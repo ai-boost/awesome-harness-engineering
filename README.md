@@ -824,6 +824,7 @@ DevOps skills for Claude Code, with previews: [agentcraft.dev](https://agentcraf
 - [System Optimizations for Cost-Efficient Agent Harnesses](https://arxiv.org/abs/2611.12122) — November 2026 UC Berkeley systems paper that treats the harness as an optimization target *without forking it*: Agency interposes on unmodified Claude Code and Codex binaries via ptrace/cgroups, translating every LLM call, syscall, and file access into a shared format where hooks apply five harness-side optimizations — mechanical tool-output compaction (~14% token reduction), LightGBM-predicted context garbage collection (~47% per compaction), a subtask stack machine that summarizes completed phases (~91% per compaction), metadata-indexed search replacing multi-turn filesystem traversal, and tool-call batching. Across SWE-bench Verified/Pro, Terminal-Bench 2, and OfficeQA Pro: up to 35% cost reduction at a 0.97 accuracy ratio, with 71–83% of tasks cheaper. The attribution finding is the complement to The Harness Effect's measurement: accuracy tracks the model, while cost variance is dominated by harness-side factors — 2.6× across configurations of the same model on the same tasks.
 
 ---
+- [9RouterX](https://github.com/yanstd888/9routerx) — Self-hosted LLM gateway in a single Go binary built for coding-agent harnesses (Claude Code, Cursor, Codex, Cline). Translates OpenAI, Anthropic, and Responses protocols at one local endpoint with automatic failover, reversible context compaction, semantic caching, and per-key token budgets.
 
 ## Related Awesome Lists
 
