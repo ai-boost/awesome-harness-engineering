@@ -793,6 +793,7 @@ Reusable starting points for harness artifacts. Copy and adapt.
 
 ## Production Infrastructure & Operations
 
+- [DSH Crew X](https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x) — A production-grade MCP worker orchestrator for DeepSeek Harness (DSH) that bridges Claude Code, Codex, Antigravity, and Grok to sandboxed DSH workers across any model provider registered in the DSH host (including custom/extension providers). Notable for its concrete harness guardrails: advisory per-`cwd` write locks with stale-holder self-healing, zero-polling long-poll watchers, streaming stall detection, custom-tier allow-list ceilings, and automatic Windows ACL fallback to temporary git worktrees. ![Stars](https://img.shields.io/github/stars/xiaobaijiadepugongyingpai-coder/dsh-crew-x?style=flat-square&label=★&color=yellow)
 - [Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report](https://arxiv.org/abs/2608.15763) — Studies how domain training can overfit an agent to its current skills, tools, prompts, and hooks, and how training across harness variations improves adaptation to later edits. Useful for teams that need to keep a compact production agent responsive to runtime changes; includes a Taobao Live deployment study.
 DevOps skills for Claude Code, with previews: [agentcraft.dev](https://agentcraft.dev/en/skills/devops/)
 
