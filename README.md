@@ -537,6 +537,8 @@ Testing and security skills for Claude Code, with previews: [agentcraft.dev](htt
 
 ---
 
+- [Agents Upstairs](https://github.com/The-code-giant/agents-upstairs-community) — MIT local-first multi-agent harness on Node 22 and built-in `node:sqlite` with explicit excerpt sharing, verifiable `Draft SHA-256` source receipts, revision loops before internal acceptance, zero-inference SQLite heartbeats, isolated Codex/Antigravity CLI quota pools, and scoped MCP/skill permission gates. ([Website](https://www.agentsupstairs.com) · [70s Walkthrough](https://youtu.be/jC6Xp93y9Ks) · [Product Hunt](https://www.producthunt.com/products/agents-upstairs)) ![Stars](https://img.shields.io/github/stars/The-code-giant/agents-upstairs-community?style=flat-square&label=★&color=yellow)
+
 ## Reference Implementations
 
 Real repositories worth studying — each with a note on *why* it's worth your time.
