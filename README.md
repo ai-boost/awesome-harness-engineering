@@ -739,6 +739,7 @@ Real repositories worth studying — each with a note on *why* it's worth your t
 - [CC Safety Net](https://github.com/kenryu42/cc-safety-net) — Pre-execution hook that parses each shell command, including ones wrapped in `bash -c` or built from variables, and blocks destructive git and filesystem operations and secret-file reads before they run, telling the agent why. Worth studying as a harness-level guard shared across many coding agents; its docs are explicit that it is not a sandbox and which failures let a command through. ![Stars](https://img.shields.io/github/stars/kenryu42/cc-safety-net?style=flat-square&label=%E2%98%85&color=yellow)
 
 ---
+- [soloknuckle (MCP server)](https://github.com/z99wE/soloknuckle) — MCP server (`npx soloknuckle-mcp`) that gives AI coding agents production-hygiene guardrails: pre-flight checks, secret scanning, an agent firewall, and rollback. Fits harness permissions/verification problems without vendor lock-in.
 
 ## Evals & Verification
 
